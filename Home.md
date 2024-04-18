@@ -7,8 +7,9 @@
 - 2 #65ff00    Transparent for SPRITES (replaces color #2 in sprite palette)
 - X #FF00FF    Transparent for VARIABLE WIDTH FONTS (must occupy entire vertical column of pixels)
 
-MAX of one 4 color palette per tile in GBC mode.
-
+- MAX of one 4 color palette per tile in GBC mode.
+- MAX of 8 BG Palettes per scene. The 8th palette is also used as the UI palette so if you use it for the BG, you have to use the same palette for text boxes.
+- MAX of 8 sprite palettes per scene. Sprites use one palette each but metasprites do not need to be composed of only one sprite palette. Sprite palettes are shared across all sprites so sprites composed using the same sprite palette slot will conflict with each other if they are supposed to be different colors.
 
 # Palettes
 Default DMG sprite palettes: OBJ0: 0,1,3 OBJ1:0,2,3
