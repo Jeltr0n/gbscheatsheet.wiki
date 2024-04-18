@@ -8,7 +8,11 @@
 
 
 1= Light Green
+
+
 2= Dark Green for BG / Transparent for sprites
+
+
 3= Black
 
 # Sprites
