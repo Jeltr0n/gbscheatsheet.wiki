@@ -1,10 +1,16 @@
 # Default colors
 ## Color Key
->0  White
->1  Light Green
->2  Dark Green for BG
+0  White
+
+
+1  Light Green
+
+
+2  Dark Green for BG
    Transparent for sprites
->3  Black
+
+
+3  Black
 
 # Sprites
 A sprite is 2 tiles stacked on top of each other (8 x 16px)
