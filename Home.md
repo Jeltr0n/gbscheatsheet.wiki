@@ -23,8 +23,8 @@ All sprite art should use colors 0,1,3 & Transparent for their sprite sheets reg
 A sprite is 2 tiles stacked on top of each other (8 x 16px)
 A metasprite is created in the sprite editor using sprites.
 A maximum of 10 sprites can be shown per row. After that, they will not be visible.
-A maximum of 38 sprites can be shown on screen at the same time without a crash.
-A maximum of 96 sprites can be stored in VRAM for bgs of 128 tiles or less.
+A maximum of 38 sprites can be shown on screen at the same time. More than that can crash your game.
+A maximum of 96 sprites can be stored in VRAM for bgs of 128 tiles or less. As your background tile count increases, your available sprite count decreases. A background with 192 tiles leaves 64 tiles for sprites.
 
 # Backgrounds
 Tile Limitations
