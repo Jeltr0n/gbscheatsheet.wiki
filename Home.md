@@ -2,7 +2,7 @@
 ## Color Index / #HEX code / Name
 - 0 #e0f8cf    White
 - 1 #86c06c    Light Green
-- 2 #306850    Dark Green for BG only
+- 2 #306850    Dark Green (for BG only)
 - 3 #071821    Black
 
 
