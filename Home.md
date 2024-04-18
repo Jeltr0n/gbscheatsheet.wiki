@@ -12,7 +12,9 @@
 - MAX of 8 sprite palettes per scene. Sprites use one palette each but metasprites do not need to be composed of only one sprite palette. Sprite palettes are shared across all sprites so sprites composed using the same sprite palette slot will conflict with each other if they are supposed to be different colors.
 
 # Palettes
-Default DMG sprite palettes: OBJ0: 0,1,3 OBJ1:0,2,3
+Default DMG sprite palettes can be changed with this [PLUG-IN](https://github.com/Y0UR-U5ERNAME/gbs-plugin-collection?tab=readme-ov-file#set-palette-colors-plugin-not-updated-for-31-yet-for-gbc)
+- OBJ0: 0,1,3
+- OBJ1:0,2,3
 
 All sprite art should use colors 0,1,3 & Transparent for their sprite sheets regardless of the desired final color. 
 
