@@ -1,5 +1,5 @@
 # Default colors
-## Color Key
+## Color Key</br>
 0= White
 1= Light Green
 2= Dark Green for BG / Transparent for sprites
