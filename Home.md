@@ -6,11 +6,18 @@
 1  Light Green
 
 
-2  Dark Green for BG
-   Transparent for sprites
+2  Dark Green for BG only
 
 
 3  Black
+
+
+4  Transparent (replaces color #2 in sprite palette)
+
+
+Default DMG sprite palettes: OBJ0: 0,1,3 OBJ1:0,2,3
+
+All sprite art should use colors 0,1,3 & Transparent for their sprite sheets regardless of the desired final color. 
 
 # Sprites
 A sprite is 2 tiles stacked on top of each other (8 x 16px)
