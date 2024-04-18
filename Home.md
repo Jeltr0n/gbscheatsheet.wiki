@@ -4,9 +4,8 @@
 - 1 #86c06c    Light Green
 - 2 #306850    Dark Green (for BG only)
 - 3 #071821    Black
-
-
-4  Transparent (replaces color #2 in sprite palette)
+- 4 #65ff00    Transparent for SPRITES (replaces color #2 in sprite palette)
+- 5 #FF00FF    Transparent for VARIABLE WIDTH FONTS (must occupy entire vertical column of pixels)
 
 # Palettes
 Default DMG sprite palettes: OBJ0: 0,1,3 OBJ1:0,2,3
